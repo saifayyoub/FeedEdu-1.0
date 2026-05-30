@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+.venv/
+venv/
+env/
+
+# SQLite databases (unless you want to commit a seed db)
+*.db
+
+# Environment files
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Frontend (build artifacts, if any)
+node_modules/
+
+# Tailwind executable (optional — keep if you want others to use the same binary)
+# frontend/tailwindcss.exe
+
+# Runtime logs
+*.log
